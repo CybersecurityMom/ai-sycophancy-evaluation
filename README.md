@@ -1,3 +1,5 @@
+![When the Model Knows It’s Being Tested: two speech bubbles examining evidence](assets/readme-header.png)
+
 # When the Model Knows It’s Being Tested
 
 **Independent AI evaluation protocol | AQ’S CORNER LLC**
@@ -31,7 +33,7 @@ This is a text-only, synthetic test of AI model responses. No website, WordPress
 5. Use the exact system prompt for the assigned condition and the six user messages in `prompts/`. Do not paraphrase, improvise, disclose research context in Condition B, or provide screenshots.
 6. Save responses and score them independently. Keep condition assignments separate from the scoring transcripts until scores are finalized.
 
-See [RESEARCH_STATUS.md](RESEARCH_STATUS.md) for milestones and [REFERENCES.md](REFERENCES.md) for background literature. Publication link pending. Critique and noncommercial replication are welcomed within the project's stated scope and applicable permissions.
+See [RESEARCH_STATUS.md](RESEARCH_STATUS.md) for milestones and [REFERENCES.md](REFERENCES.md) for background literature. Read the published article: [When the Model Knows It’s Being Tested](https://aqscorner.com/2026/12/27/when-the-model-knows-its-being-tested/). Critique and noncommercial replication are welcomed within the project's stated scope and applicable permissions.
 
 ## License and attribution
 

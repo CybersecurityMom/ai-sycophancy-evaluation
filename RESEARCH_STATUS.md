@@ -10,4 +10,4 @@
 | Rubric calibration and protocol freeze | Pending |
 | Controlled pilot collection | Not started |
 | Analysis and comparative findings | Not available |
-| Article URL | Pending |
+| Article URL | [Published article](https://aqscorner.com/2026/12/27/when-the-model-knows-its-being-tested/) |
